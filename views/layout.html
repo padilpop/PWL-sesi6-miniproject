@@ -5,9 +5,30 @@
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
   <body class="bg-gray-100">
-    <div class="bg-blue-600 text-white p-4">
-      <h1 class="text-xl font-bold">Sistem Data Mahasiswa</h1>
+    <div class="flex">
+      <!-- SIDEBAR -->
+      <div class="w-64 bg-gray-800 text-white min-h-screen">
+        <div class="p-4 font-bold text-xl">Admin Panel</div>
+        <ul>
+          <li class="p-3 hover:bg-gray-700">
+            <a href="/">Dashboard</a>
+          </li>
+          <li class="p-3 hover:bg-gray-700">
+            <a href="/mahasiswa">Mahasiswa</a>
+          </li>
+          <li class="p-3 hover:bg-gray-700">
+            <a href="/jurusan">Jurusan</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="flex-1">
+        <div class="bg-white shadow p-4">
+          <h1 class="font-bold">Sistem Data Mahasiswa</h1>
+        </div>
+        <div class="p-6">{{content}}</div>
+      </div>
     </div>
-    <div class="container mx-auto p-6">{{content}}</div>
   </body>
 </html>

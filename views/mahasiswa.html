@@ -1,13 +1,18 @@
-<!doctype html>
-<html>
-  <head>
-    <title>CRUD Mahasiswa</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-  </head>
-  <body class="bg-gray-100">
-    <div class="bg-blue-600 text-white p-4">
-      <h1 class="text-xl font-bold">Sistem Data Mahasiswa</h1>
-    </div>
-    <div class="container mx-auto p-6">{{content}}</div>
-  </body>
-</html>
+<h2 class="text-xl font-bold mb-4">Data Mahasiswa</h2>
+<a href="/tambah" class="bg-green-500 text-white px-4 py-2 rounded">
+  Tambah Mahasiswa
+</a>
+<table class="table-auto w-full mt-4 bg-white">
+  <thead>
+    <tr class="bg-gray-200">
+      <th class="p-2">ID</th>
+      <th class="p-2">Nama</th>
+      <th class="p-2">Jurusan</th>
+      <th class="p-2">Angkatan</th>
+      <th class="p-2">Aksi</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{rows}}
+  </tbody>
+</table>
